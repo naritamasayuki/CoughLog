@@ -1,16 +1,15 @@
 # AdMob 広告・課金セットアップ手順（せきレコ / CoughLog）
 
-## 1. 導入済み広告フォーマット（3種類）
+## 1. 導入済み広告フォーマット（3種類・本番ID設定済み）
 
-`DEBUG` ビルド（開発・シミュレータ検証）では Google 公式テスト広告 ID が自動適用されます。  
-初回 App Store 申請（`Release` アーカイブ作成）前に、AdMob コンソールで『せきレコ（CoughLog）』を新規アプリ登録し、以下 4 箇所を本番 ID に更新してください。
+`DEBUG` ビルド（開発・シミュレータ検証）では Google 公式テスト広告 ID が自動適用され、`Release` 本番ビルドでは以下の『せきレコ（CoughLog）』専用 ID が自動適用されます。
 
 1. **`CoughLog/Resources/Info.plist`**
-   - `GADApplicationIdentifier`: 新規発行した AdMob アプリ ID（`ca-app-pub-4261439423960578~XXXXXXXXXX`）
+   - `GADApplicationIdentifier`: `ca-app-pub-4261439423960578~5250520617`
 2. **`CoughLog/Services/AdService.swift`（`#else` ブロック内）**
-   - `bannerAdUnitID`: 下部アダプティブバナー広告ユニット ID
-   - `interstitialAdUnitID`: 朝のレポート閲覧後 1日1回インタースティシャル広告ユニット ID
-   - `rewardedAdUnitID`: 24時間 Plus お試し解放リワード広告ユニット ID
+   - `bannerAdUnitID` (`BottomBanner`): `ca-app-pub-4261439423960578/7807712838`
+   - `interstitialAdUnitID` (`MorningReportInterstitial`): `ca-app-pub-4261439423960578/1422744219`
+   - `rewardedAdUnitID` (`RewardedTrial`): `ca-app-pub-4261439423960578/6279485070`
 
 ## 2. UMP / ATT / プライバシー整合性
 

@@ -18,10 +18,9 @@ final class AdService: ObservableObject {
     static let rewardedAdUnitID: String? = "ca-app-pub-3940256099942544/1712485313"
     static let interstitialAdUnitID: String? = "ca-app-pub-3940256099942544/4411468910"
     #else
-    // 初回 App Store 申請前に AdMob で『せきレコ』専用ユニットを発行して設定する（docs/ADMOB_SETUP.md 参照）
-    static let bannerAdUnitID: String? = nil
-    static let rewardedAdUnitID: String? = nil
-    static let interstitialAdUnitID: String? = nil
+    static let bannerAdUnitID: String? = "ca-app-pub-4261439423960578/7807712838"
+    static let rewardedAdUnitID: String? = "ca-app-pub-4261439423960578/6279485070"
+    static let interstitialAdUnitID: String? = "ca-app-pub-4261439423960578/1422744219"
     #endif
 
     private static let lastMorningInterstitialDayKey = "last_morning_interstitial_day"
