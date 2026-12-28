@@ -1,0 +1,121 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CoughLog"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "せきレコ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "夜间咳嗽记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "夜間咳嗽記錄"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CoughLog"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "せきレコ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "夜间咳嗽记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "夜間咳嗽記錄"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Privacy - Microphone Usage Description",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to record overnight sleep audio on your device to automatically count cough timing and play clips during doctor visits."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "就寝中の咳の回数・時間帯を端末内で自動記録し、診察時に医師へ音声を確認してもらうためにマイク録音を使用します。音声は外部サーバーへ送信されません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要使用麦克风在设备本地录制夜间睡眠声音，以自动统计咳嗽次数与时段，并在就诊时向医生回放音频。录音不会上传至外部服务器。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要使用麥克風在裝置本機錄製夜間睡眠聲音，以自動統計咳嗽次數與時段，並在就診時向醫師播放音訊。錄音不會上傳至外部伺服器。"
+          }
+        }
+      }
+    },
+    "NSUserTrackingUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ad revenue keeps this app free. Allowing tracking shows more relevant ads. Your recorded cough audio and self-check logs stay on your device and are never used for advertising."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "広告の収益でアプリを無料で提供しています。許可すると、より関連性の高い広告が表示されます。録音した咳の音声やセルフチェック記録を広告に使うことはありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "广告收入让本应用保持免费。允许跟踪可显示更相关的广告。您录制的咳嗽音频和自检记录保留在本地，绝不会用于广告。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "廣告收入讓本 App 保持免費。允許追蹤可顯示更相關的廣告。您錄製的咳嗽音訊與自我記錄保留於本機，絕不會用於廣告。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
